@@ -1,0 +1,7 @@
+4321 Xbox 8
+1234 Laptop 3
+4213 CPU 3
+111111 Hyundai 5
+11111 Honda 1
+1111111 Accura 9
+1738 GPU 6

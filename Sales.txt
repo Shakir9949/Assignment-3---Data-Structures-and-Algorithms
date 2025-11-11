@@ -1,0 +1,7 @@
+1001 Ali Shakir 1234 Laptop 1999.99 3
+1002 Harith Abdullahi 4321 Xbox 999.99 8
+1003 Nebil Ferej 1738 GPU 9999.99 6
+1004 Brodi Repcovici 4213 CPU 4498.99 3
+1005 Ali Shakir 11111 Honda 9998.98 1
+1006 Nebil Ferej 111111 Hyundai 9879.99 5
+1007 harith Abdullahi 1111111 Accura 94549.97 9
